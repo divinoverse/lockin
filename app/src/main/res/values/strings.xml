@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">LOCKIn</string>
+    <string name="app_tagline">Take control. Stay focused.</string>
+    <string name="accessibility_service_label">LOCKIn Distraction Blocker</string>
+    <string name="accessibility_service_description">Detects when you open an app you selected to block during an active focus session, Strict Mode, or schedule, and shows the LOCKIn focus protection screen. LOCKIn never reads keystrokes, messages, passwords, or screen contents, and never uploads data.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_block">Block</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_finish">Start LOCKIn</string>
+    <string name="onboarding_welcome_title">Welcome to LOCKIn</string>
+    <string name="onboarding_welcome_subtitle">Take control of your time.</string>
+    <string name="onboarding_welcome_body">A calm, distraction-free workspace built to help you study deeply, measure real progress, and reclaim your attention. 100% free, offline-first, and private.</string>
+    <string name="onboarding_focus_title">Deep focus sessions</string>
+    <string name="onboarding_focus_body">Run Pomodoro cycles, custom countdowns, or open stopwatches backed by a reliable background timer. Tag sessions by subject and track only real completed focus time.</string>
+    <string name="onboarding_block_title">Block distracting apps</string>
+    <string name="onboarding_block_body">Pause social feeds and games while you study using Android Accessibility protection, scheduled rules, Strict Mode, and an optional local-only DNS website shield.</string>
+    <string name="onboarding_screentime_title">Honest screen-time insights</string>
+    <string name="onboarding_screentime_body">Inspect your actual device usage via Android Usage Access. Compare deep focus against distracting apps — zero fabricated stats, zero cloud uploads.</string>
+    <string name="onboarding_goal_title">Daily focus target</string>
+    <string name="onboarding_goal_body">Choose a realistic daily study target to anchor your streaks. You can adjust this anytime in Settings.</string>
+    <string name="onboarding_permissions_title">Optional device permissions</string>
+    <string name="onboarding_permissions_body">Grant only what you need, when you need it. Every permission is explained clearly and can be enabled or revoked later.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_timer_ongoing_name">Active Focus Timer</string>
+    <string name="channel_timer_ongoing_desc">Ongoing countdown for active focus and break sessions.</string>
+    <string name="channel_timer_alerts_name">Session Alerts</string>
+    <string name="channel_timer_alerts_desc">Notifications when a focus session or break starts or completes.</string>
+    <string name="channel_blocker_name">Focus Protection</string>
+    <string name="channel_blocker_desc">Status updates for scheduled blocking, Strict Mode, and local DNS shield.</string>
+    <string name="channel_reminders_name">Daily Goal Reminders</string>
+    <string name="channel_reminders_desc">Gentle daily reminders for your focus target and habits.</string>
+
+    <!-- Actions & Common -->
+    <string name="action_start_focus">Start Focus</string>
+    <string name="action_resume_focus">Resume</string>
+    <string name="action_pause_focus">Pause</string>
+    <string name="action_end_session">End Session</string>
+    <string name="action_return_to_focus">Return to focus</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_grant">Enable</string>
+    <string name="status_granted">Enabled</string>
+    <string name="status_not_granted">Not enabled</string>
+
+    <!-- Blocking Screen -->
+    <string name="block_stay_focused">Stay focused.</string>
+    <string name="block_minimal_reminder">This app is paused during your focus protection window.</string>
+    <string name="block_disclaimer">Android always preserves access to Emergency Calls and System Settings.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_summary">All sessions, blocked lists, habits, schedules, and usage summaries stay strictly on your device in a local Room database. No account, no ads, no analytics, no remote servers.</string>
+</resources>

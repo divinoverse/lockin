@@ -1,0 +1,6 @@
+{
+  "name": "LOCKIn",
+  "description": "Take control. Stay focused. A privacy-first native Android productivity, focus timer, distraction blocker, and screen-time tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
